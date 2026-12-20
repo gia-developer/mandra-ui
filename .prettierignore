@@ -1,0 +1,4 @@
+theme/generated
+global.css
+package-lock.json
+nativewind-env.d.ts

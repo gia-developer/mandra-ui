@@ -1,0 +1,1 @@
+export const TEMPLATE_CARD_PREVIEW_HEIGHT = 300;

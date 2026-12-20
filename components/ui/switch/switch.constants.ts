@@ -1,0 +1,7 @@
+export const SWITCH_TRACK_WIDTH = 48;
+
+export const SWITCH_THUMB_SIZE = 24;
+
+export const SWITCH_PADDING = 2;
+
+export const SWITCH_THUMB_TRAVEL = SWITCH_TRACK_WIDTH - SWITCH_THUMB_SIZE - SWITCH_PADDING * 2;

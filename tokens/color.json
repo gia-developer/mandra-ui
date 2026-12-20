@@ -1,0 +1,1029 @@
+{
+  "source": "Mandra UI Pro Figma file YgGxg6Iczt1ZZPG4Y6O7RT",
+  "exportedAt": "2026-12-10",
+  "collection": "Theme",
+  "modes": ["light", "dark"],
+  "defaultMode": "dark",
+  "colors": [
+    {
+      "name": "background",
+      "figma": "color/background",
+      "dark": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      },
+      "light": {
+        "value": "#fbf9fd",
+        "alias": "color/night/25"
+      }
+    },
+    {
+      "name": "foreground",
+      "figma": "color/foreground",
+      "dark": {
+        "value": "#f6f4fb",
+        "alias": "color/night/50"
+      },
+      "light": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      }
+    },
+    {
+      "name": "card",
+      "figma": "color/card",
+      "dark": {
+        "value": "#17122b",
+        "alias": "color/night/900"
+      },
+      "light": {
+        "value": "#ffffff",
+        "alias": "color/white"
+      }
+    },
+    {
+      "name": "card-foreground",
+      "figma": "color/card-foreground",
+      "dark": {
+        "value": "#f6f4fb",
+        "alias": "color/night/50"
+      },
+      "light": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      }
+    },
+    {
+      "name": "popover",
+      "figma": "color/popover",
+      "dark": {
+        "value": "#17122b",
+        "alias": "color/night/900"
+      },
+      "light": {
+        "value": "#ffffff",
+        "alias": "color/white"
+      }
+    },
+    {
+      "name": "popover-foreground",
+      "figma": "color/popover-foreground",
+      "dark": {
+        "value": "#f6f4fb",
+        "alias": "color/night/50"
+      },
+      "light": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      }
+    },
+    {
+      "name": "primary",
+      "figma": "color/primary",
+      "dark": {
+        "value": "#b899ff",
+        "alias": "color/brand/300"
+      },
+      "light": {
+        "value": "#b899ff",
+        "alias": "color/brand/300"
+      }
+    },
+    {
+      "name": "primary-foreground",
+      "figma": "color/primary-foreground",
+      "dark": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      },
+      "light": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      }
+    },
+    {
+      "name": "secondary",
+      "figma": "color/secondary",
+      "dark": {
+        "value": "#272140",
+        "alias": "color/night/800"
+      },
+      "light": {
+        "value": "#f6f4fb",
+        "alias": "color/night/50"
+      }
+    },
+    {
+      "name": "secondary-foreground",
+      "figma": "color/secondary-foreground",
+      "dark": {
+        "value": "#f6f4fb",
+        "alias": "color/night/50"
+      },
+      "light": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      }
+    },
+    {
+      "name": "muted",
+      "figma": "color/muted",
+      "dark": {
+        "value": "#272140",
+        "alias": "color/night/800"
+      },
+      "light": {
+        "value": "#f6f4fb",
+        "alias": "color/night/50"
+      }
+    },
+    {
+      "name": "muted-foreground",
+      "figma": "color/muted-foreground",
+      "dark": {
+        "value": "#b6aed1",
+        "alias": "color/night/300"
+      },
+      "light": {
+        "value": "#3c3558",
+        "alias": "color/night/700"
+      }
+    },
+    {
+      "name": "accent",
+      "figma": "color/accent",
+      "dark": {
+        "value": "#272140",
+        "alias": "color/night/800"
+      },
+      "light": {
+        "value": "#f4f0ff",
+        "alias": "color/brand/50"
+      }
+    },
+    {
+      "name": "accent-foreground",
+      "figma": "color/accent-foreground",
+      "dark": {
+        "value": "#f6f4fb",
+        "alias": "color/night/50"
+      },
+      "light": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      }
+    },
+    {
+      "name": "destructive",
+      "figma": "color/destructive",
+      "dark": {
+        "value": "#fe9eaf",
+        "alias": "color/flare/400"
+      },
+      "light": {
+        "value": "#f9717a",
+        "alias": "color/crimson/400"
+      }
+    },
+    {
+      "name": "destructive-foreground",
+      "figma": "color/destructive-foreground",
+      "dark": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      },
+      "light": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      }
+    },
+    {
+      "name": "destructive-muted",
+      "figma": "color/destructive-muted",
+      "dark": {
+        "value": "#350011",
+        "alias": "color/flare/950"
+      },
+      "light": {
+        "value": "#fdf0f3",
+        "alias": "color/crimson/100"
+      }
+    },
+    {
+      "name": "border",
+      "figma": "color/border",
+      "dark": {
+        "value": "#ffffff1a",
+        "alias": "color/white-alpha/10"
+      },
+      "light": {
+        "value": "#0c08181a",
+        "alias": "color/night-alpha/10"
+      }
+    },
+    {
+      "name": "input",
+      "figma": "color/input",
+      "dark": {
+        "value": "#6d648f",
+        "alias": "color/night/500"
+      },
+      "light": {
+        "value": "#8f86b0",
+        "alias": "color/night/400"
+      }
+    },
+    {
+      "name": "ring",
+      "figma": "color/ring",
+      "dark": {
+        "value": "#9c6bff",
+        "alias": "color/brand/400"
+      },
+      "light": {
+        "value": "#6f2bf0",
+        "alias": "color/brand/600"
+      }
+    },
+    {
+      "name": "success",
+      "figma": "color/success",
+      "dark": {
+        "value": "#13dea3",
+        "alias": "color/spring/400"
+      },
+      "light": {
+        "value": "#13dea3",
+        "alias": "color/spring/400"
+      }
+    },
+    {
+      "name": "success-foreground",
+      "figma": "color/success-foreground",
+      "dark": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      },
+      "light": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      }
+    },
+    {
+      "name": "success-muted",
+      "figma": "color/success-muted",
+      "dark": {
+        "value": "#001e13",
+        "alias": "color/spring/950"
+      },
+      "light": {
+        "value": "#cefbe5",
+        "alias": "color/spring/100"
+      }
+    },
+    {
+      "name": "warning",
+      "figma": "color/warning",
+      "dark": {
+        "value": "#fea754",
+        "alias": "color/sunset/400"
+      },
+      "light": {
+        "value": "#fea754",
+        "alias": "color/sunset/400"
+      }
+    },
+    {
+      "name": "warning-foreground",
+      "figma": "color/warning-foreground",
+      "dark": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      },
+      "light": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      }
+    },
+    {
+      "name": "warning-muted",
+      "figma": "color/warning-muted",
+      "dark": {
+        "value": "#281200",
+        "alias": "color/sunset/950"
+      },
+      "light": {
+        "value": "#fef5ed",
+        "alias": "color/sunset/50"
+      }
+    },
+    {
+      "name": "info",
+      "figma": "color/info",
+      "dark": {
+        "value": "#2bd1fe",
+        "alias": "color/frost/400"
+      },
+      "light": {
+        "value": "#2bd1fe",
+        "alias": "color/frost/400"
+      }
+    },
+    {
+      "name": "info-foreground",
+      "figma": "color/info-foreground",
+      "dark": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      },
+      "light": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      }
+    },
+    {
+      "name": "info-muted",
+      "figma": "color/info-muted",
+      "dark": {
+        "value": "#001c25",
+        "alias": "color/frost/950"
+      },
+      "light": {
+        "value": "#d8f4ff",
+        "alias": "color/frost/100"
+      }
+    },
+    {
+      "name": "risk-low",
+      "figma": "color/risk-low",
+      "dark": {
+        "value": "#13dea3",
+        "alias": "color/spring/400"
+      },
+      "light": {
+        "value": "#13dea3",
+        "alias": "color/spring/400"
+      }
+    },
+    {
+      "name": "risk-low-foreground",
+      "figma": "color/risk-low-foreground",
+      "dark": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      },
+      "light": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      }
+    },
+    {
+      "name": "risk-low-muted",
+      "figma": "color/risk-low-muted",
+      "dark": {
+        "value": "#001e13",
+        "alias": "color/spring/950"
+      },
+      "light": {
+        "value": "#cefbe5",
+        "alias": "color/spring/100"
+      }
+    },
+    {
+      "name": "risk-medium",
+      "figma": "color/risk-medium",
+      "dark": {
+        "value": "#fea754",
+        "alias": "color/sunset/400"
+      },
+      "light": {
+        "value": "#fea754",
+        "alias": "color/sunset/400"
+      }
+    },
+    {
+      "name": "risk-medium-foreground",
+      "figma": "color/risk-medium-foreground",
+      "dark": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      },
+      "light": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      }
+    },
+    {
+      "name": "risk-medium-muted",
+      "figma": "color/risk-medium-muted",
+      "dark": {
+        "value": "#281200",
+        "alias": "color/sunset/950"
+      },
+      "light": {
+        "value": "#fef5ed",
+        "alias": "color/sunset/50"
+      }
+    },
+    {
+      "name": "risk-high",
+      "figma": "color/risk-high",
+      "dark": {
+        "value": "#fe9eaf",
+        "alias": "color/flare/400"
+      },
+      "light": {
+        "value": "#f9717a",
+        "alias": "color/crimson/400"
+      }
+    },
+    {
+      "name": "risk-high-foreground",
+      "figma": "color/risk-high-foreground",
+      "dark": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      },
+      "light": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      }
+    },
+    {
+      "name": "risk-high-muted",
+      "figma": "color/risk-high-muted",
+      "dark": {
+        "value": "#350011",
+        "alias": "color/flare/950"
+      },
+      "light": {
+        "value": "#fdf0f3",
+        "alias": "color/crimson/100"
+      }
+    },
+    {
+      "name": "agent",
+      "figma": "color/agent",
+      "dark": {
+        "value": "#adb8fd",
+        "alias": "color/iris/400"
+      },
+      "light": {
+        "value": "#adb8fd",
+        "alias": "color/iris/400"
+      }
+    },
+    {
+      "name": "agent-foreground",
+      "figma": "color/agent-foreground",
+      "dark": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      },
+      "light": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      }
+    },
+    {
+      "name": "agent-muted",
+      "figma": "color/agent-muted",
+      "dark": {
+        "value": "#111338",
+        "alias": "color/iris/950"
+      },
+      "light": {
+        "value": "#eaeefe",
+        "alias": "color/iris/100"
+      }
+    },
+    {
+      "name": "glass",
+      "figma": "color/glass",
+      "dark": {
+        "value": "#ffffff0d",
+        "alias": "color/white-alpha/5"
+      },
+      "light": {
+        "value": "#ffffff99",
+        "alias": "color/white-alpha/60"
+      }
+    },
+    {
+      "name": "glass-border",
+      "figma": "color/glass-border",
+      "dark": {
+        "value": "#ffffff1a",
+        "alias": "color/white-alpha/10"
+      },
+      "light": {
+        "value": "#0c08181a",
+        "alias": "color/night-alpha/10"
+      }
+    },
+    {
+      "name": "glass-highlight",
+      "figma": "color/glass-highlight",
+      "dark": {
+        "value": "#ffffff33",
+        "alias": "color/white-alpha/20"
+      },
+      "light": {
+        "value": "#ffffffcc",
+        "alias": "color/white-alpha/80"
+      }
+    },
+    {
+      "name": "glow-primary",
+      "figma": "color/glow-primary",
+      "dark": {
+        "value": "#8344ff66",
+        "alias": "color/brand-alpha/40"
+      },
+      "light": {
+        "value": "#8344ff33",
+        "alias": "color/brand-alpha/20"
+      }
+    },
+    {
+      "name": "glow-agent",
+      "figma": "color/glow-agent",
+      "dark": {
+        "value": "#8792ff66",
+        "alias": "color/iris-alpha/40"
+      },
+      "light": {
+        "value": "#8792ff33",
+        "alias": "color/iris-alpha/20"
+      }
+    },
+    {
+      "name": "shadow",
+      "figma": "color/shadow",
+      "dark": {
+        "value": "#0c081899",
+        "alias": "color/night-alpha/60"
+      },
+      "light": {
+        "value": "#0c081826",
+        "alias": "color/night-alpha/15"
+      }
+    },
+    {
+      "name": "glow-primary-strong",
+      "figma": "color/glow-primary-strong",
+      "dark": {
+        "value": "#8344ff99",
+        "alias": "color/brand-alpha/60"
+      },
+      "light": {
+        "value": "#8344ff33",
+        "alias": "color/brand-alpha/20"
+      }
+    },
+    {
+      "name": "glow-agent-strong",
+      "figma": "color/glow-agent-strong",
+      "dark": {
+        "value": "#8792ff99",
+        "alias": "color/iris-alpha/60"
+      },
+      "light": {
+        "value": "#8792ff33",
+        "alias": "color/iris-alpha/20"
+      }
+    },
+    {
+      "name": "inverse",
+      "figma": "color/inverse",
+      "dark": {
+        "value": "#f4f0ff",
+        "alias": "color/brand/50"
+      },
+      "light": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      }
+    },
+    {
+      "name": "inverse-foreground",
+      "figma": "color/inverse-foreground",
+      "dark": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      },
+      "light": {
+        "value": "#f6f4fb",
+        "alias": "color/night/50"
+      }
+    },
+    {
+      "name": "ring-neutral",
+      "figma": "color/ring-neutral",
+      "dark": {
+        "value": "#f6f4fb",
+        "alias": "color/night/50"
+      },
+      "light": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      }
+    },
+    {
+      "name": "ring-destructive",
+      "figma": "color/ring-destructive",
+      "dark": {
+        "value": "#fe9eaf",
+        "alias": "color/flare/400"
+      },
+      "light": {
+        "value": "#e34757",
+        "alias": "color/crimson/600"
+      }
+    },
+    {
+      "name": "ring-offset",
+      "figma": "color/ring-offset",
+      "dark": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      },
+      "light": {
+        "value": "#fbf9fd",
+        "alias": "color/night/25"
+      }
+    },
+    {
+      "name": "pressed",
+      "figma": "color/pressed",
+      "dark": {
+        "value": "#3c3558",
+        "alias": "color/night/700"
+      },
+      "light": {
+        "value": "#ebe8f5",
+        "alias": "color/night/100"
+      }
+    },
+    {
+      "name": "overlay",
+      "figma": "color/overlay",
+      "dark": {
+        "value": "#0c0818cc",
+        "alias": "color/night-alpha/80"
+      },
+      "light": {
+        "value": "#0c081899",
+        "alias": "color/night-alpha/60"
+      }
+    },
+    {
+      "name": "chart-1",
+      "figma": "color/chart-1",
+      "dark": {
+        "value": "#b899ff",
+        "alias": "color/brand/300"
+      },
+      "light": {
+        "value": "#b899ff",
+        "alias": "color/brand/300"
+      }
+    },
+    {
+      "name": "chart-2",
+      "figma": "color/chart-2",
+      "dark": {
+        "value": "#adb8fd",
+        "alias": "color/iris/400"
+      },
+      "light": {
+        "value": "#adb8fd",
+        "alias": "color/iris/400"
+      }
+    },
+    {
+      "name": "chart-3",
+      "figma": "color/chart-3",
+      "dark": {
+        "value": "#13dea3",
+        "alias": "color/spring/400"
+      },
+      "light": {
+        "value": "#13dea3",
+        "alias": "color/spring/400"
+      }
+    },
+    {
+      "name": "chart-4",
+      "figma": "color/chart-4",
+      "dark": {
+        "value": "#fea754",
+        "alias": "color/sunset/400"
+      },
+      "light": {
+        "value": "#fea754",
+        "alias": "color/sunset/400"
+      }
+    },
+    {
+      "name": "chart-5",
+      "figma": "color/chart-5",
+      "dark": {
+        "value": "#2bd1fe",
+        "alias": "color/frost/400"
+      },
+      "light": {
+        "value": "#2bd1fe",
+        "alias": "color/frost/400"
+      }
+    },
+    {
+      "name": "primary-text",
+      "figma": "color/primary-text",
+      "dark": {
+        "value": "#b899ff",
+        "alias": "color/brand/300"
+      },
+      "light": {
+        "value": "#5b1fd1",
+        "alias": "color/brand/700"
+      }
+    },
+    {
+      "name": "success-text",
+      "figma": "color/success-text",
+      "dark": {
+        "value": "#13dea3",
+        "alias": "color/spring/400"
+      },
+      "light": {
+        "value": "#03553c",
+        "alias": "color/spring/800"
+      }
+    },
+    {
+      "name": "destructive-text",
+      "figma": "color/destructive-text",
+      "dark": {
+        "value": "#fe9eaf",
+        "alias": "color/flare/400"
+      },
+      "light": {
+        "value": "#a60c1c",
+        "alias": "color/crimson/800"
+      }
+    },
+    {
+      "name": "warning-text",
+      "figma": "color/warning-text",
+      "dark": {
+        "value": "#fea754",
+        "alias": "color/sunset/400"
+      },
+      "light": {
+        "value": "#6a3a02",
+        "alias": "color/sunset/800"
+      }
+    },
+    {
+      "name": "info-text",
+      "figma": "color/info-text",
+      "dark": {
+        "value": "#2bd1fe",
+        "alias": "color/frost/400"
+      },
+      "light": {
+        "value": "#005064",
+        "alias": "color/frost/800"
+      }
+    },
+    {
+      "name": "agent-text",
+      "figma": "color/agent-text",
+      "dark": {
+        "value": "#adb8fd",
+        "alias": "color/iris/400"
+      },
+      "light": {
+        "value": "#393e86",
+        "alias": "color/iris/800"
+      }
+    },
+    {
+      "name": "risk-low-text",
+      "figma": "color/risk-low-text",
+      "dark": {
+        "value": "#13dea3",
+        "alias": "color/spring/400"
+      },
+      "light": {
+        "value": "#03553c",
+        "alias": "color/spring/800"
+      }
+    },
+    {
+      "name": "risk-medium-text",
+      "figma": "color/risk-medium-text",
+      "dark": {
+        "value": "#fea754",
+        "alias": "color/sunset/400"
+      },
+      "light": {
+        "value": "#6a3a02",
+        "alias": "color/sunset/800"
+      }
+    },
+    {
+      "name": "risk-high-text",
+      "figma": "color/risk-high-text",
+      "dark": {
+        "value": "#fe9eaf",
+        "alias": "color/flare/400"
+      },
+      "light": {
+        "value": "#a60c1c",
+        "alias": "color/crimson/800"
+      }
+    },
+    {
+      "name": "primary-border",
+      "figma": "color/primary-border",
+      "dark": {
+        "value": "#b899ff",
+        "alias": "color/brand/300"
+      },
+      "light": {
+        "value": "#8344ff",
+        "alias": "color/brand/500"
+      }
+    },
+    {
+      "name": "success-border",
+      "figma": "color/success-border",
+      "dark": {
+        "value": "#13dea3",
+        "alias": "color/spring/400"
+      },
+      "light": {
+        "value": "#03976d",
+        "alias": "color/spring/600"
+      }
+    },
+    {
+      "name": "warning-border",
+      "figma": "color/warning-border",
+      "dark": {
+        "value": "#fea754",
+        "alias": "color/sunset/400"
+      },
+      "light": {
+        "value": "#b96a02",
+        "alias": "color/sunset/600"
+      }
+    },
+    {
+      "name": "destructive-border",
+      "figma": "color/destructive-border",
+      "dark": {
+        "value": "#fe9eaf",
+        "alias": "color/flare/400"
+      },
+      "light": {
+        "value": "#e34757",
+        "alias": "color/crimson/600"
+      }
+    },
+    {
+      "name": "agent-border",
+      "figma": "color/agent-border",
+      "dark": {
+        "value": "#adb8fd",
+        "alias": "color/iris/400"
+      },
+      "light": {
+        "value": "#6a73de",
+        "alias": "color/iris/600"
+      }
+    },
+    {
+      "name": "primary-solid",
+      "figma": "color/primary-solid",
+      "dark": {
+        "value": "#b899ff",
+        "alias": "color/brand/300"
+      },
+      "light": {
+        "value": "#8344ff",
+        "alias": "color/brand/500"
+      }
+    },
+    {
+      "name": "success-solid",
+      "figma": "color/success-solid",
+      "dark": {
+        "value": "#13dea3",
+        "alias": "color/spring/400"
+      },
+      "light": {
+        "value": "#03976d",
+        "alias": "color/spring/600"
+      }
+    },
+    {
+      "name": "warning-solid",
+      "figma": "color/warning-solid",
+      "dark": {
+        "value": "#fea754",
+        "alias": "color/sunset/400"
+      },
+      "light": {
+        "value": "#b96a02",
+        "alias": "color/sunset/600"
+      }
+    },
+    {
+      "name": "destructive-solid",
+      "figma": "color/destructive-solid",
+      "dark": {
+        "value": "#fe9eaf",
+        "alias": "color/flare/400"
+      },
+      "light": {
+        "value": "#e34757",
+        "alias": "color/crimson/600"
+      }
+    },
+    {
+      "name": "agent-solid",
+      "figma": "color/agent-solid",
+      "dark": {
+        "value": "#adb8fd",
+        "alias": "color/iris/400"
+      },
+      "light": {
+        "value": "#6a73de",
+        "alias": "color/iris/600"
+      }
+    },
+    {
+      "name": "solid-foreground",
+      "figma": "color/solid-foreground",
+      "dark": {
+        "value": "#0c0818",
+        "alias": "color/night/950"
+      },
+      "light": {
+        "value": "#ffffff",
+        "alias": "color/white"
+      }
+    },
+    {
+      "name": "virtual-card-violet",
+      "figma": "color/brand/700",
+      "dark": {
+        "value": "#5b1fd1",
+        "alias": "color/brand/700"
+      },
+      "light": {
+        "value": "#5b1fd1",
+        "alias": "color/brand/700"
+      }
+    },
+    {
+      "name": "virtual-card-iris",
+      "figma": "color/iris/800",
+      "dark": {
+        "value": "#393e86",
+        "alias": "color/iris/800"
+      },
+      "light": {
+        "value": "#393e86",
+        "alias": "color/iris/800"
+      }
+    },
+    {
+      "name": "virtual-card-neutral",
+      "figma": "color/night/800",
+      "dark": {
+        "value": "#272140",
+        "alias": "color/night/800"
+      },
+      "light": {
+        "value": "#272140",
+        "alias": "color/night/800"
+      }
+    },
+    {
+      "name": "virtual-card-ink",
+      "figma": "color/night/50",
+      "dark": {
+        "value": "#f6f4fb",
+        "alias": "color/night/50"
+      },
+      "light": {
+        "value": "#f6f4fb",
+        "alias": "color/night/50"
+      }
+    }
+  ]
+}

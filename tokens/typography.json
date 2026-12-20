@@ -1,0 +1,173 @@
+{
+  "source": "Mandra UI Pro Figma file YgGxg6Iczt1ZZPG4Y6O7RT",
+  "exportedAt": "2026-12-10",
+  "fontFamily": {
+    "name": "Fira Sans",
+    "weights": {
+      "normal": {
+        "weight": 400,
+        "asset": "FiraSans_400Regular"
+      },
+      "medium": {
+        "weight": 500,
+        "asset": "FiraSans_500Medium"
+      },
+      "semibold": {
+        "weight": 600,
+        "asset": "FiraSans_600SemiBold"
+      }
+    }
+  },
+  "sizes": {
+    "xs": {
+      "fontSize": 12,
+      "lineHeight": 16
+    },
+    "sm": {
+      "fontSize": 14,
+      "lineHeight": 20
+    },
+    "base": {
+      "fontSize": 16,
+      "lineHeight": 24
+    },
+    "lg": {
+      "fontSize": 18,
+      "lineHeight": 28
+    },
+    "xl": {
+      "fontSize": 20,
+      "lineHeight": 28
+    },
+    "2xl": {
+      "fontSize": 24,
+      "lineHeight": 32
+    },
+    "3xl": {
+      "fontSize": 30,
+      "lineHeight": 36
+    },
+    "4xl": {
+      "fontSize": 36,
+      "lineHeight": 40
+    },
+    "5xl": {
+      "fontSize": 48,
+      "lineHeight": 48
+    },
+    "8xl": {
+      "fontSize": 96,
+      "lineHeight": 96
+    }
+  },
+  "styles": [
+    {
+      "figma": "text-xs/normal",
+      "size": "xs",
+      "weight": "normal",
+      "underline": false
+    },
+    {
+      "figma": "text-xs/medium",
+      "size": "xs",
+      "weight": "medium",
+      "underline": false
+    },
+    {
+      "figma": "text-xs/semibold",
+      "size": "xs",
+      "weight": "semibold",
+      "underline": false
+    },
+    {
+      "figma": "text-sm/normal",
+      "size": "sm",
+      "weight": "normal",
+      "underline": false
+    },
+    {
+      "figma": "text-sm/medium",
+      "size": "sm",
+      "weight": "medium",
+      "underline": false
+    },
+    {
+      "figma": "text-base/normal",
+      "size": "base",
+      "weight": "normal",
+      "underline": false
+    },
+    {
+      "figma": "text-base/medium",
+      "size": "base",
+      "weight": "medium",
+      "underline": false
+    },
+    {
+      "figma": "text-lg/medium",
+      "size": "lg",
+      "weight": "medium",
+      "underline": false
+    },
+    {
+      "figma": "text-xl/medium",
+      "size": "xl",
+      "weight": "medium",
+      "underline": false
+    },
+    {
+      "figma": "text-xl/semibold",
+      "size": "xl",
+      "weight": "semibold",
+      "underline": false
+    },
+    {
+      "figma": "text-2xl/semibold",
+      "size": "2xl",
+      "weight": "semibold",
+      "underline": false
+    },
+    {
+      "figma": "text-3xl/semibold",
+      "size": "3xl",
+      "weight": "semibold",
+      "underline": false
+    },
+    {
+      "figma": "text-4xl/semibold",
+      "size": "4xl",
+      "weight": "semibold",
+      "underline": false
+    },
+    {
+      "figma": "text-5xl/semibold",
+      "size": "5xl",
+      "weight": "semibold",
+      "underline": false
+    },
+    {
+      "figma": "text-sm/medium-underline",
+      "size": "sm",
+      "weight": "medium",
+      "underline": true
+    },
+    {
+      "figma": "text-base/medium-underline",
+      "size": "base",
+      "weight": "medium",
+      "underline": true
+    },
+    {
+      "figma": "text-lg/medium-underline",
+      "size": "lg",
+      "weight": "medium",
+      "underline": true
+    },
+    {
+      "figma": "text-8xl/semibold",
+      "size": "8xl",
+      "weight": "semibold",
+      "underline": false
+    }
+  ]
+}
